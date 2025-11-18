@@ -1,0 +1,176 @@
+html, body { 
+  margin: 0; 
+  padding: 0; 
+}
+
+html { 
+  scroll-behavior: smooth; 
+}
+
+body {
+  font-family: "Manrope", Arial, sans-serif;
+  color: #111111;
+  background: #ffffff;
+  line-height: 1.5;
+  padding-top: 80px;            
+}
+
+
+img { 
+  display: block; 
+  max-width: 100%; 
+  height: auto; 
+}
+
+.navbar {
+  position: fixed; 
+  top: 0; 
+  left: 0; 
+  right: 0; 
+  z-index: 1000;
+  background: #e7e6e6;
+  font-family: "Merriweather", serif;  
+  border-bottom: 1px solid #eee;
+  display: flex; 
+  align-items: center; 
+  justify-content: space-between; 
+  gap: 16px;
+  padding: 20px 18px;
+}
+
+.initials-logo {
+  text-decoration: none; 
+  color: #111; 
+  letter-spacing: 2px;
+  font-family: "Merriweather", serif;  
+  font-weight: 600; 
+  font-size: 28px;
+  display: inline-block; 
+}
+
+.navbar-links ul { 
+  list-style: none; 
+  margin: 0; 
+  padding: 0; 
+  display: flex;
+  gap: 22px; 
+}
+
+.navbar-links a {
+  text-decoration: none; 
+  color: #111111; 
+  font-weight: 1.5rem; 
+  letter-spacing: .3px;
+  position: relative;
+}
+
+.navbar-links a::after {
+  content: ""; 
+  position: absolute; 
+  left: 0; 
+  bottom: 0;
+  width: 0; 
+  height: 2px; 
+  background: #111111; 
+  transition: width .18s ease;
+}
+
+.navbar-links a:hover::after, 
+.navbar-links a.active::after { 
+  width: 100%; 
+}
+
+.home-image{
+  position: relative;
+  height: 850px; min-height: 520px;
+  background: url("images/main.jpg") center / cover no-repeat; 
+  will-change: transform;
+}
+
+.home-text {
+  position: absolute; 
+  inset: 0;
+  display: flex; 
+  flex-direction: column; 
+  align-items: center; 
+  justify-content: center;
+  text-align: center; 
+  padding: 0 16px; 
+  color: #ffffff;
+  opacity: 0; 
+  transform: translateY(10px);
+  animation: heroFade .6s ease-out .1s forwards;
+}
+
+@keyframes heroFade { to { opacity: 1; transform: translateY(0); } }
+
+.home-title {
+  font-family: Arial, Helvetica, sans-serif; 
+  font-weight: 600; 
+  letter-spacing: 1px;
+  font-size: 40px; 
+  margin: 0 0 10px; 
+  text-shadow: 0 2px 12px rgba(0,0,0,.35);
+}
+
+.home-sub {
+  font-size: 20px; 
+  max-width: 820px; 
+  margin: 0 0 18px;
+  text-shadow: 0 2px 12px rgba(0,0,0,.35);
+}
+
+.learnmore {
+  position: absolute; 
+  left: 50%; 
+  transform: translateX(-50%);
+  bottom: 22px; 
+  color: #ffffff; 
+  text-decoration: none; 
+  letter-spacing: .3px;
+  opacity: .9; 
+  transition: opacity .15s ease, transform .15s ease;
+}
+
+.learnmore:hover { 
+  opacity: 1; 
+  transform: translateX(-50%) translateY(-2px); 
+}
+
+section { 
+  padding: 56px 18px; 
+}
+
+.about-me { 
+  max-width: 1100px; 
+  margin: 0 auto; 
+}
+
+.about-title {
+  font-family: "Merriweather", serif; 
+  font-size: 28px; 
+  margin: 0 0 12px;
+}
+.about-text { 
+  font-size: 18px; 
+  color: #413636; 
+  margin: 0 0 14px; 
+}
+
+.copyright { 
+  max-width: 1100px; 
+  margin: 0 auto; 
+  padding: 16px 18px 24px; 
+  text-align: center; 
+}
+
+.address p, 
+.copyright p { 
+  margin: 0 0 6px; 
+}
+
+footer { 
+  background: #e7e6e6; 
+  color: #000000;
+  border-top: 1px solid #eeeeee; 
+}
